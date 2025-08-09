@@ -21,6 +21,32 @@ public class Main {
 
         Scanner scanner=new Scanner(System.in);
 
+        System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+        System.out.println("Welcome to the Quiz Game!");
+        System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+
+        for( int i=0; i< questions.length;i++){
+            System.out.println(questions[i]);
+            for(String option : options[i]){
+                System.out.println(option);
+            }
+            System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+            System.out.println("Enter your guess: ");
+            guess = scanner.nextInt();
+
+            if(guess == answers[i]){
+                System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+                System.out.println("CORRECT!");
+                System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+            }
+            else{
+                System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+                System.out.println("INCORRECT!");
+                System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+            }
+        }
+
+
 
 
         scanner.close();
