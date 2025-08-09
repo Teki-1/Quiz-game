@@ -38,6 +38,7 @@ public class Main {
                 System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
                 System.out.println("CORRECT!");
                 System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
+                score++;
             }
             else{
                 System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
@@ -45,9 +46,7 @@ public class Main {
                 System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
             }
         }
-
-
-
+        System.out.println("FINAL SCORE: "+ score + "out of "+ questions.length);
 
         scanner.close();
     }
