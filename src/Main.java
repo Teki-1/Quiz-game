@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] arg){
 
@@ -13,5 +15,14 @@ public class Main {
                                 ,{"1- Steve Jobs","2- Bill Gates","3- Alan Turing","4- Charles Babbage"}
                                 ,{"1- COBOL","2- C","3- Fortran","4- Assembly"}};
 
+        int [] answers={3,1,2,4,3};
+        int score=0;
+        int guess;
+
+        Scanner scanner=new Scanner(System.in);
+
+
+
+        scanner.close();
     }
 }
